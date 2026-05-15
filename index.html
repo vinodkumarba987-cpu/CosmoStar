@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CosmoStar - A Living Digital Universe</title>
+    
+    <!-- CSS Stylesheets -->
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/universe.css">
+    <link rel="stylesheet" href="css/stars.css">
+    <link rel="stylesheet" href="css/galaxy.css">
+    <link rel="stylesheet" href="css/planets.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/camera.css">
+    <link rel="stylesheet" href="css/ui.css">
+    <link rel="stylesheet" href="css/hologram.css">
+    <link rel="stylesheet" href="css/blackhole.css">
+    <link rel="stylesheet" href="css/warp.css">
+    <link rel="stylesheet" href="css/assistant.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Google Fonts for Futuristic Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Space+Mono:wght@400;700&family=Audiowide&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Main Universe Container -->
+    <div id="universe-container" class="universe-container">
+        <!-- Starfield Canvas -->
+        <canvas id="starfield-canvas" class="starfield-canvas"></canvas>
+        
+        <!-- Galaxy Canvas -->
+        <canvas id="galaxy-canvas" class="galaxy-canvas"></canvas>
+        
+        <!-- Solar System Container -->
+        <div id="solar-system" class="solar-system-container"></div>
+        
+        <!-- UI Layers -->
+        <div id="ui-layer" class="ui-layer">
+            <!-- Navigation Bar -->
+            <nav id="navbar" class="navbar-container"></nav>
+            
+            <!-- Planet Information Panel -->
+            <div id="planet-panel" class="planet-panel hidden"></div>
+            
+            <!-- AI Assistant Terminal -->
+            <div id="ai-assistant" class="ai-terminal hidden"></div>
+            
+            <!-- Crosshair -->
+            <div id="crosshair" class="crosshair"></div>
+        </div>
+    </div>
+    
+    <!-- Landing Screen Overlay -->
+    <div id="landing-screen" class="landing-screen">
+        <div class="landing-content">
+            <h1 class="landing-title">COSMOSTAR</h1>
+            <p class="landing-subtitle">A Living Digital Universe</p>
+            <button id="begin-btn" class="begin-button">Begin Exploration</button>
+            <p class="landing-instruction">Drag to navigate • Scroll to zoom • Click planets to explore</p>
+        </div>
+        <div class="landing-background-animation"></div>
+    </div>
+    
+    <!-- JavaScript Modules -->
+    <!-- Utilities -->
+    <script src="js/utilities.js"></script>
+    
+    <!-- Core Engine Systems -->
+    <script src="js/universeEngine.js"></script>
+    <script src="js/proceduralGeneration.js"></script>
+    <script src="js/timeEvolution.js"></script>
+    
+    <!-- Rendering Systems -->
+    <script src="js/starfield.js"></script>
+    <script src="js/galaxyGenerator.js"></script>
+    <script src="js/solarSystem.js"></script>
+    <script src="js/planetSystem.js"></script>
+    
+    <!-- Interaction Systems -->
+    <script src="js/cameraController.js"></script>
+    <script src="js/planetInteractions.js"></script>
+    <script src="js/warpTravel.js"></script>
+    
+    <!-- Dynamic Systems -->
+    <script src="js/blackholeSystem.js"></script>
+    <script src="js/ecosystemEngine.js"></script>
+    <script src="js/emotionSystem.js"></script>
+    <script src="js/civilizationDiscovery.js"></script>
+    <script src="js/infiniteUniverse.js"></script>
+    
+    <!-- UI & Assistive Systems -->
+    <script src="js/aiAssistant.js"></script>
+    <script src="js/soundEngine.js"></script>
+    
+    <!-- Main Entry Point -->
+    <script src="js/main.js"></script>
+</body>
+</html>
